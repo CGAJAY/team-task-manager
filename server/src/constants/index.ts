@@ -1,2 +1,3 @@
 export const PORT = process.env.PORT || 3005;
-export const MONGO_URI = process.env.MONGO_URI || "mongodb";
+export const MONGO_URI =
+    process.env.MONGO_URI || "mongodb://127.0.0.1:27017/team-task-manager-dev";
